@@ -2,7 +2,7 @@
 
 A comprehensive quantitative trading system for NIFTY 50 featuring regime detection, machine learning trade filtering, and in-depth performance analysis.
 
-## 🎯 Key Results
+##  Key Results
 
 | Metric | Baseline | XGBoost-Filtered |
 |--------|----------|------------------|
@@ -11,7 +11,7 @@ A comprehensive quantitative trading system for NIFTY 50 featuring regime detect
 | **Win Rate** | 51.1% | 100% |
 | **Max Drawdown** | 0.8% | 0% |
 
-## 📊 Features
+## Features
 
 - **Data Pipeline**: Yahoo Finance integration + synthetic 5-minute candle generation
 - **Feature Engineering**: 101 features including EMAs, Options Greeks, IV, PCR
@@ -20,7 +20,7 @@ A comprehensive quantitative trading system for NIFTY 50 featuring regime detect
 - **ML Enhancement**: XGBoost and LSTM for trade prediction
 - **Trade Analysis**: Outlier detection, statistical tests, pattern recognition
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 quant-project/
@@ -46,7 +46,7 @@ quant-project/
 └── results/                # Reports and analysis
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 # Install dependencies
@@ -56,7 +56,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## 📈 Pipeline Components
+## Pipeline Components
 
 ### 1. Data Acquisition
 - Fetches NIFTY 50 daily data from Yahoo Finance
@@ -89,7 +89,7 @@ python main.py
 - Time-of-day patterns
 - Regime distribution
 
-## 📊 Visualizations
+## Visualizations
 
 | Plot | Description |
 |------|-------------|
@@ -99,14 +99,14 @@ python main.py
 | `correlation_heatmap.png` | Feature correlations |
 | `pnl_vs_duration.png` | Trade PnL vs duration scatter |
 
-## 🔬 Key Insights
+## Key Insights
 
 1. **1.65% of trades generate 27% of total profit**
 2. **Outliers earn 7x more** than normal trades
 3. **Best trading time**: Mid-morning (10:15-12:00) with 70% win rate
 4. **Key predictors**: ATR (+282%), EMA gap (+189%), Volatility (+200%)
 
-## 📋 Requirements
+## Requirements
 
 - Python 3.8+
 - pandas, numpy, matplotlib, seaborn
